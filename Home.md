@@ -18,7 +18,7 @@ The Africa CDC Knowledge HUB provides a comprehensive platform for accessing res
 
 ## Getting Started
 1. **Accessing the Platform**
-   Navigate to [Africa CDC Knowledge HUB](https://khub.africacdc.org).
+   Navigate to [Africa CDC Knowledge HUB](https://khub.africacdc.org/demo).
 
 2. **Registration and Login**
    - New users can register by clicking on the "Sign Up" button.
